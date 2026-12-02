@@ -2,6 +2,8 @@
 
 A static website for learning the 1,000 most frequent Chinese characters (English UI, with Sino-Vietnamese / Hán Việt readings).
 
+🌐 **Live site: [minhhoang2007.github.io/hanzi](https://minhhoang2007.github.io/hanzi/)**
+
 - **Welcome** — where characters come from (oracle bone → simplified) and the Six Writings (六书).
 - **Characters** — 1,000 characters ordered by frequency, in levels of 100: stroke animation, write-it quiz, pinyin, Hán Việt, traditional form, how it's built, common words.
 - **Look-alikes** — characters that are another character plus a stroke (木本末未, 日目白自, 己已巳, 鸟乌…).
