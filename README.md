@@ -1,8 +1,8 @@
 # Hanzi Ink
 
-A small website for learning the 1,000 most common Chinese characters.
+Hanzi Ink is a small website for learning the 1,000 most common Chinese characters. Each one comes with its stroke order, readings, origin and common words.
 
-Open it here: https://minhhoang2007.github.io/hanzi/
+Try it here: https://minhhoang2007.github.io/hanzi/
 
 ## Run
 
